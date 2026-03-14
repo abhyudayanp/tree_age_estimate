@@ -1,0 +1,6 @@
+venv/
+*.pkl
+*.TIF
+*.tif
+LC08_*
+__pycache__/
